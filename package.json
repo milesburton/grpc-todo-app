@@ -13,7 +13,7 @@
   "author": "Your Name",
   "license": "MIT",
   "dependencies": {
-    "@grpc/grpc-js": "^1.8.13",
+    "@grpc/grpc-js": "^1.13.6",
     "@grpc/proto-loader": "^0.8.1"
   },
   "devDependencies": {
